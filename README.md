@@ -70,5 +70,5 @@ streamlit run app.py
 
 ### Ссылка на Streamlit-приложение
 
-**Ссылка:** 
+**Ссылка:** https://hsemlhw1-5adtyarsfmvyyr6i5xusdt.streamlit.app/
 
